@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/old.css" />
+    <link rel="stylesheet" href="css/main.css" />
+    <title>Home</title>
+  </head>
+
+  <body>
+    <main>
+      <!-- uapp start
+    =========================================== -->
+      <section class="uapp" id="application">
+        <div class="auto__container">
+          <form id="appform" action="" class="uapp__inner">
+            <div class="uappContent active" id="step1">
+              <div class="uappContent__title myTitle">
+                <h6>SENIORBAULEITER/PROJEKTLEITER (M/W/D) NRW</h6>
+              </div>
+              <div class="uappContent__form">
+                <div class="uappContent__inputs">
+                  <div class="input first">
+                    <select name="job" id="posSelect">
+                      <option value="0" hidden>Auswahl Stelle</option>
+                      <option value="Initiativbewerbung">
+                        Initiativbewerbung
+                      </option>
+                      <option value="SENIORBAULEITER/PROJEKTLEITER (M/W/D) NRW">
+                        SENIORBAULEITER/PROJEKTLEITER (M/W/D) NRW
+                      </option>
+                      <option value="Example2">Example2</option>
+                      <option value="Example3">Example3</option>
+                      <option value="Example4">Example4</option>
+                    </select>
+                    <span> </span>
+                  </div>
+                  <div class="uappContent__inputs-inner" id="addInputs">
+                    <div class="input">
+                      <select name="standort" id="">
+                        <option value="0" hidden>Auswahl Standort</option>
+                        <option value="Example1">Example1</option>
+                        <option value="Example2">Example2</option>
+                        <option value="Example3">Example3</option>
+                        <option value="Example4">Example4</option>
+                      </select>
+                      <span> </span>
+                    </div>
+                    <div class="input">
+                      <input
+                        class="upper"
+                        type="text"
+                        name="Einsatzbereich"
+                        placeholder="Einsatzbereich bitte angeben"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <div class="progress">
+                  <div class="progress__bar">
+                    <span style="max-width: 16.6%"></span>
+                  </div>
+                  <div class="progress__foot">
+                    <h6>Ausbildung</h6>
+                    <h6>1 von 6</h6>
+                  </div>
+                </div>
+                <div class="uappContent__title">
+                  <h6>Was ist Ihr höchster Bildungsabschluss?</h6>
+                </div>
+                <div class="uappContent__row">
+                  <div class="uappContent__col">
+                    <button
+                      type="button"
+                      class="uappContent__button"
+                      id="trainingBtn"
+                    >
+                      Ausbildung
+                    </button>
+                    <div class="uappContent__training" id="training">
+                      <div class="input__outer big">
+                        <h6>Welche Ausbildung haben sie Abgeschlossen?</h6>
+                        <div class="input">
+                          <input
+                            type="text"
+                            placeholder="Tischlermeister"
+                            name="ausbildung"
+                            data-value="uniType"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="uappContent__col">
+                    <button
+                      type="button"
+                      class="uappContent__button"
+                      id="universityBtn"
+                    >
+                      Universität/FH
+                    </button>
+                    <div class="uappContent__university" id="university">
+                      <div class="uappContent__radios">
+                        <label for="" class="uappContent__radio">
+                          <input
+                            type="radio"
+                            name="abschluss"
+                            value="Bachelor"
+                            data-value="uniType"
+                          />
+                          <span> Bachelor </span>
+                        </label>
+                        <label for="" class="uappContent__radio">
+                          <input
+                            type="radio"
+                            name="abschluss"
+                            value="Master"
+                            data-value="uniType"
+                          />
+                          <span> Master </span>
+                        </label>
+                        <label for="" class="uappContent__radio">
+                          <input
+                            type="radio"
+                            name="abschluss"
+                            value="DIPLOM"
+                            data-value="uniType"
+                          />
+                          <span> DIPLOM </span>
+                        </label>
+                      </div>
+                      <div class="input__outer hidden">
+                        <h6>Studiengang:</h6>
+                        <div class="input">
+                          <input
+                            type="text"
+                            placeholder="Architektur"
+                            name="studiengang"
+                            data-value="uniType"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="uappContent__foot">
+                <button
+                  type="button"
+                  class="uappContent__arrow stepBtn"
+                  data-tab="#step1"
+                  disabled
+                  id="cancelBtn"
+                >
+                  Zurück
+                </button>
+                <button
+                  type="button"
+                  class="uappContent__arrow stepBtn jobVal"
+                  data-tab="#step2"
+                >
+                  WEITER
+                </button>
+              </div>
+            </div>
+            <div class="uappContent" id="step2">
+              <div class="uappContent__form">
+                <div class="uappContent__title myTitle">
+                  <h6>SENIORBAULEITER/PROJEKTLEITER (M/W/D) NRW</h6>
+                </div>
+                <div class="progress">
+                  <div class="progress__bar">
+                    <span style="max-width: 33.3%"></span>
+                  </div>
+                  <div class="progress__foot">
+                    <h6>Berufserfahrung</h6>
+                    <h6>2 von 6</h6>
+                  </div>
+                </div>
+                <div class="uappContent__title">
+                  <h6>Wie viel Erfahrung haben sie in folgenden Bereichen?</h6>
+                </div>
+                <div class="uappContent__row">
+                  <div class="uappContent__col">
+                    <div class="uappContent__tag">
+                      Lph 2 und 3 HOAI - <br />
+                      Kostenermittlung
+                    </div>
+                    <div class="uappContent__radios">
+                      <label for="" class="uappContent__radio">
+                        <input
+                          type="radio"
+                          name="lp2"
+                          data-value="lp-2"
+                          value="Viel (ab 5 Jahre)"
+                        />
+                        <span> Viel (ab 5 Jahre) </span>
+                      </label>
+                      <label for="" class="uappContent__radio">
+                        <input
+                          type="radio"
+                          name="lp2"
+                          data-value="lp-2"
+                          value="MitteL (3-5 Jahre)"
+                        />
+                        <span> MitteL (3-5 Jahre) </span>
+                      </label>
+                      <label for="" class="uappContent__radio">
+                        <input
+                          type="radio"
+                          name="lp2"
+                          data-value="lp-2"
+                          value="Beginner (Bis 3 Jahre)"
+                        />
+                        <span> Beginner (Bis 3 Jahre) </span>
+                      </label>
+                      <label for="" class="uappContent__radio">
+                        <input
+                          type="radio"
+                          name="lp2"
+                          data-value="lp-2"
+                          value="Keine"
+                        />
+                        <span> Keine </span>
+                      </label>
+                    </div>
+                  </div>
+                  <div class="uappContent__col">
+                    <div class="uappContent__tag">
+                      Lph 6 - Vorbereitung der Vergabe
+                    </div>
+                    <div class="uappContent__radios">
+                      <label for="" class="uappContent__radio">
+                        <input
+                          type="radio"
+                          name="lp6"
+                          data-value="lp-6"
+                          value="Viel (ab 5 Jahre)"
+                        />
+                        <span> Viel (ab 5 Jahre) </span>
+                      </label>
+                      <label for="" class="uappContent__radio">
+                        <input
+                          type="radio"
+                          name="lp6"
+                          data-value="lp-6"
+                          value="MitteL (3-5 Jahre)"
+                        />
+                        <span>MitteL (3-5 Jahre) </span>
+                      </label>
+                      <label for="" class="uappContent__radio">
+                        <input
+                          type="radio"
+                          name="lp6"
+                          data-value="lp-6"
+                          value="Beginner (Bis 3 Jahre)"
+                        />
+                        <span> Beginner (Bis 3 Jahre) </span>
+                      </label>
+                      <label for="" class="uappContent__radio">
+                        <input
+                          type="radio"
+                          name="lp6"
+                          data-value="lp-6"
+                          value="Keine"
+                        />
+                        <span> Keine </span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+                <div class="uappContent__row">
+                  <div class="uappContent__col">
+                    <div class="uappContent__tag">
+                      Lph 7 - Mitwirkung bei der Vergabe
+                    </div>
+                    <div class="uappContent__radios">
+                      <label for="" class="uappContent__radio">
+                        <input
+                          type="radio"
+                          name="lp7"
+                          data-value="lp-7"
+                          value="Viel (ab 5 Jahre)"
+                        />
+                        <span> Viel (ab 5 Jahre) </span>
+                      </label>
+                      <label for="" class="uappContent__radio">
+                        <input
+                          type="radio"
+                          name="lp7"
+                          data-value="lp-7"
+                          value="MitteL (3-5 Jahre)"
+                        />
+                        <span> MitteL (3-5 Jahre) </span>
+                      </label>
+                      <label for="" class="uappContent__radio">
+                        <input
+                          type="radio"
+                          name="lp7"
+                          data-value="lp-7"
+                          value="Beginner (Bis 3 Jahre)"
+                        />
+                        <span> Beginner (Bis 3 Jahre) </span>
+                      </label>
+                      <label for="" class="uappContent__radio">
+                        <input
+                          type="radio"
+                          name="lp7"
+                          data-value="lp-7"
+                          value="Keine"
+                        />
+                        <span> Keine </span>
+                      </label>
+                    </div>
+                  </div>
+                  <div class="uappContent__col">
+                    <div class="uappContent__tag">
+                      Lph 8 - Objektüberwachung
+                    </div>
+                    <div class="uappContent__radios">
+                      <label for="" class="uappContent__radio">
+                        <input
+                          type="radio"
+                          name="lp8"
+                          data-value="lp-8"
+                          value="Viel (ab 5 Jahre)"
+                        />
+                        <span> Viel (ab 5 Jahre) </span>
+                      </label>
+                      <label for="" class="uappContent__radio">
+                        <input
+                          type="radio"
+                          name="lp8"
+                          data-value="lp-8"
+                          value="MitteL (3-5 Jahre)"
+                        />
+                        <span> MitteL (3-5 Jahre) </span>
+                      </label>
+                      <label for="" class="uappContent__radio">
+                        <input
+                          type="radio"
+                          name="lp8"
+                          data-value="lp-8"
+                          value="Beginner (Bis 3 Jahre)"
+                        />
+                        <span> Beginner (Bis 3 Jahre) </span>
+                      </label>
+                      <label for="" class="uappContent__radio">
+                        <input
+                          type="radio"
+                          name="lp8"
+                          data-value="lp-8"
+                          value="Keine"
+                        />
+                        <span> Keine </span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="uappContent__foot">
+                <button
+                  type="button"
+                  class="uappContent__arrow stepBtn"
+                  data-tab="#step1"
+                >
+                  Zurück
+                </button>
+                <button
+                  type="button"
+                  class="uappContent__arrow stepBtn"
+                  data-tab="#step3"
+                >
+                  Überspringen
+                </button>
+
+                <button
+                  type="button"
+                  class="uappContent__arrow stepBtn"
+                  data-tab="#step3"
+                >
+                  WEITER
+                </button>
+              </div>
+            </div>
+            <div class="uappContent" id="step3">
+              <div class="uappContent__form">
+                <div class="uappContent__title myTitle">
+                  <h6>SENIORBAULEITER/PROJEKTLEITER (M/W/D) NRW</h6>
+                </div>
+                <div class="progress">
+                  <div class="progress__bar">
+                    <span style="max-width: 50%"></span>
+                  </div>
+                  <div class="progress__foot">
+                    <h6>Sprachen</h6>
+                    <h6>3 von 6</h6>
+                  </div>
+                </div>
+                <div class="uappContent__title">
+                  <h6>Wie sicher sind sie in folgenden sprachen?</h6>
+                </div>
+                <div class="uappContent__row">
+                  <div class="uappContent__col">
+                    <div class="uappContent__tag">Deutsch</div>
+                    <div class="uappContent__radios">
+                      <label for="" class="uappContent__radio">
+                        <input
+                          type="radio"
+                          name="deutsch"
+                          data-value="german"
+                          value="Muttersprache"
+                        />
+                        <span> Muttersprache </span>
+                      </label>
+                      <label for="" class="uappContent__radio">
+                        <input
+                          type="radio"
+                          name="deutsch"
+                          data-value="german"
+                          value="Verhandlungssicher"
+                        />
+                        <span> Verhandlungssicher </span>
+                      </label>
+                      <label for="" class="uappContent__radio">
+                        <input
+                          type="radio"
+                          name="deutsch"
+                          data-value="german"
+                          value="Fliessend/Gute Kenntnisse"
+                        />
+                        <span> Fliessend/Gute Kenntnisse </span>
+                      </label>
+                      <label for="" class="uappContent__radio">
+                        <input
+                          type="radio"
+                          name="deutsch"
+                          data-value="german"
+                          value="Grundkenntnisse"
+                        />
+                        <span> Grundkenntnisse </span>
+                      </label>
+                    </div>
+                  </div>
+                  <div class="uappContent__col">
+                    <div class="uappContent__tag">Englisch</div>
+                    <div class="uappContent__radios">
+                      <label for="" class="uappContent__radio">
+                        <input
+                          type="radio"
+                          name="englisch"
+                          data-value="english"
+                          value="Muttersprache"
+                        />
+                        <span> Muttersprache </span>
+                      </label>
+                      <label for="" class="uappContent__radio">
+                        <input
+                          type="radio"
+                          name="englisch"
+                          data-value="english"
+                          value="Verhandlungssicher"
+                        />
+                        <span> Verhandlungssicher </span>
+                      </label>
+                      <label for="" class="uappContent__radio">
+                        <input
+                          type="radio"
+                          name="englisch"
+                          data-value="english"
+                          value="Fliessend/Gute Kenntnisse"
+                        />
+                        <span> Fliessend/Gute Kenntnisse </span>
+                      </label>
+                      <label for="" class="uappContent__radio">
+                        <input
+                          type="radio"
+                          name="englisch"
+                          data-value="english"
+                          value="Grundkenntnisse"
+                        />
+                        <span> Grundkenntnisse </span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="input__outer">
+                  <h6>Weitere Sprachkenntnisse</h6>
+                  <div class="input">
+                    <input
+                      type="text"
+                      placeholder="Niederländisch, Portugiesisch"
+                      name="sprachen"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="uappContent__foot">
+                <button
+                  type="button"
+                  class="uappContent__arrow stepBtn"
+                  data-tab="#step2"
+                >
+                  Zurück
+                </button>
+                <button
+                  type="button"
+                  class="uappContent__arrow stepBtn"
+                  data-tab="#step4"
+                >
+                  WEITER
+                </button>
+              </div>
+            </div>
+            <div class="uappContent" id="step4">
+              <div class="uappContent__form">
+                <div class="uappContent__title myTitle">
+                  <h6>SENIORBAULEITER/PROJEKTLEITER (M/W/D) NRW</h6>
+                </div>
+                <div class="progress">
+                  <div class="progress__bar">
+                    <span style="max-width: 66.6%"></span>
+                  </div>
+                  <div class="progress__foot">
+                    <h6>weitere infos</h6>
+                    <h6>4 von 6</h6>
+                  </div>
+                </div>
+                <div class="uappContent__title">
+                  <h6>Frühestes eintrittsadatum</h6>
+                </div>
+                <div class="input__outer">
+                  <h6>Datum wählen:</h6>
+                  <div class="input">
+                    <input
+                      type="date"
+                      placeholder="Bitte Datum angeben"
+                      name="eintritt"
+                      id="datePick"
+                      data-value="birthDate"
+                    />
+                    <img src="./images/calendar.svg" alt="" />
+                    <label> Bitte Datum angeben </label>
+                  </div>
+                </div>
+              </div>
+              <div class="uappContent__foot">
+                <button
+                  type="button"
+                  class="uappContent__arrow stepBtn"
+                  data-tab="#step3"
+                >
+                  Zurück
+                </button>
+                <button
+                  type="button"
+                  class="uappContent__arrow stepBtn"
+                  data-tab="#step5"
+                >
+                  WEITER
+                </button>
+              </div>
+            </div>
+            <div class="uappContent" id="step5">
+              <div class="uappContent__form">
+                <div class="uappContent__title myTitle">
+                  <h6>SENIORBAULEITER/PROJEKTLEITER (M/W/D) NRW</h6>
+                </div>
+                <div class="progress">
+                  <div class="progress__bar">
+                    <span style="max-width: 83.3%"></span>
+                  </div>
+                  <div class="progress__foot">
+                    <h6>Uploads</h6>
+                    <h6>5 von 6</h6>
+                  </div>
+                </div>
+                <div class="uappContent__uploads" id="uploadWrapper">
+                  <div class="input__outer">
+                    <h6>CV*</h6>
+                    <div class="input">
+                      <input
+                        type="file"
+                        required
+                        placeholder="Dokument auswählen (max. 4 MB)"
+                        name="CVFile"
+                        class="cvInput"
+                        id="cvInput"
+                        data-value="cv"
+                      />
+                      <img src="./images/upload.svg" alt="" />
+                      <label> Dokument auswählen (max. 4 MB) </label>
+                    </div>
+                  </div>
+                  <div class="input__outer">
+                    <h6>Anschreiben</h6>
+                    <div class="input">
+                      <input
+                        type="file"
+                        placeholder="Dokument auswählen (max. 4 MB)"
+                        name="coverLetterFile"
+                        data-value="CoverLetter"
+                      />
+                      <img src="./images/upload.svg" alt="" />
+                      <label> Dokument auswählen (max. 4 MB) </label>
+                    </div>
+                  </div>
+                  <div class="input__outer">
+                    <h6>Zeugnisse</h6>
+                    <div class="input">
+                      <input
+                        type="file"
+                        placeholder="Dokument auswählen (max. 4 MB)"
+                        name="certificatesFile"
+                        data-value="certificates"
+                      />
+                      <img src="./images/upload.svg" alt="" />
+                      <label> Dokument auswählen (max. 4 MB) </label>
+                    </div>
+                  </div>
+                  <div class="input__outer">
+                    <h6>WEITEREs</h6>
+                    <div class="input">
+                      <input
+                        type="file"
+                        placeholder="Dokument auswählen (max. 4 MB)"
+                        name="moreFiles"
+                        data-value="moreFiles"
+                      />
+                      <img src="./images/upload.svg" alt="" />
+                      <label> Dokument auswählen (max. 4 MB) </label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="uappContent__foot">
+                <button
+                  type="button"
+                  class="uappContent__arrow stepBtn"
+                  data-tab="#step4"
+                >
+                  Zurück
+                </button>
+                <button
+                  type="button"
+                  class="uappContent__arrow stepBtn fileInpVal"
+                  data-tab="#step6"
+                >
+                  WEITER
+                </button>
+              </div>
+              <div class="uappContent__req">*Pflichtfeld</div>
+            </div>
+            <div class="uappContent" id="step6">
+              <div class="uappContent__form">
+                <div class="uappContent__title">
+                  <h6>SENIORBAULEITER/PROJEKTLEITER (M/W/D) NRW</h6>
+                </div>
+                <div class="progress">
+                  <div class="progress__bar">
+                    <span style="max-width: 100%"></span>
+                  </div>
+                  <div class="progress__foot">
+                    <h6>Persönliche Daten</h6>
+                    <h6>6 von 6</h6>
+                  </div>
+                </div>
+                <div class="uappContent__row">
+                  <div class="input__outer">
+                    <h6>Anrede</h6>
+                    <div class="input">
+                      <select
+                        name="anrede"
+                        class="personalSel"
+                        data-value="salutation"
+                      >
+                        <option value="0" hidden></option>
+                        <option value="Herr">Herr</option>
+                        <option value="Frau">Frau</option>
+                        <option value="Divers">Divers</option>
+                        <option value="Keine">Keine</option>
+                      </select>
+                      <span></span>
+                    </div>
+                  </div>
+                  <div class="input__outer">
+                    <h6>Titel</h6>
+                    <div class="input">
+                      <select
+                        name="titel"
+                        class="personalSel"
+                        data-value="title"
+                      >
+                        <option value="0" hidden></option>
+                        <option value="Prof.">Prof.</option>
+                        <option value="Dr.">Dr.</option>
+                      </select>
+                      <span></span>
+                    </div>
+                  </div>
+                  <div class="input__outer">
+                    <h6>Vorname*</h6>
+                    <div class="input">
+                      <input
+                        type="text"
+                        class="requiredInput personalInp"
+                        name="vorname"
+                        required
+                        data-value="name"
+                      />
+                    </div>
+                  </div>
+                  <div class="input__outer">
+                    <h6>Nachname*</h6>
+                    <div class="input">
+                      <input
+                        type="text"
+                        class="requiredInput personalInp"
+                        name="nachname"
+                        data-value="surname"
+                        required
+                      />
+                    </div>
+                  </div>
+                  <div class="input__outer">
+                    <h6>Strasse Hausnummer</h6>
+                    <div class="input">
+                      <input
+                        type="text"
+                        name="strasse"
+                        class="personalInp"
+                        data-value="street"
+                      />
+                    </div>
+                  </div>
+                  <div class="input__outer">
+                    <h6>Wohnort</h6>
+                    <div class="input">
+                      <input
+                        data-value="residence"
+                        type="text"
+                        name="ort"
+                        class="personalInp"
+                      />
+                    </div>
+                  </div>
+                  <div class="input__outer">
+                    <h6>E-Mail*</h6>
+                    <div class="input">
+                      <input
+                        type="email"
+                        class="requiredInput personalInp emailVal"
+                        name="email"
+                        data-value="emailValue"
+                        required
+                      />
+                    </div>
+                  </div>
+                  <div class="input__outer">
+                    <h6>Telefon</h6>
+                    <div class="input">
+                      <input
+                        data-value="phoneNum"
+                        type="tel"
+                        name="telefon"
+                        class="personalInp"
+                      />
+                    </div>
+                  </div>
+                  <div class="input__outer big">
+                    <h6>Ihre Nachricht an uns</h6>
+                    <div class="input">
+                      <textarea
+                        name="nachricht"
+                        id=""
+                        rows="1"
+                        class="personalInp"
+                        data-value="textField"
+                        placeholder="Sehr geehrte Damen und Herren,"
+                      ></textarea>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="uappContent__foot">
+                <button
+                  type="button"
+                  class="uappContent__arrow stepBtn"
+                  data-tab="#step5"
+                >
+                  Zurück
+                </button>
+                <button
+                  type="button"
+                  class="uappContent__arrow stepBtn inpVal"
+                  data-tab="#step7"
+                >
+                  WEITER
+                </button>
+              </div>
+              <div class="uappContent__req">*Pflichtfeld</div>
+            </div>
+            <div class="uappContent" id="step7">
+              <div class="uappContent__results">
+                <div class="uappContent__title myTitle">
+                  <h6>SENIORBAULEITER/PROJEKTLEITER (M/W/D) NRW</h6>
+                </div>
+                <div class="progress">
+                  <div class="progress__bar">
+                    <span style="max-width: 100%"></span>
+                  </div>
+                  <div class="progress__foot">
+                    <h6>Angaben prüfen</h6>
+                  </div>
+                </div>
+                <div class="uappContent__title">
+                  <h6>
+                    Bitte prüfen sie ihre Angaben und bestätigen diese mit
+                    „Absenden“.
+                  </h6>
+                </div>
+                <div class="uappInfo">
+                  <div class="uappInfo__title">
+                    <h6>Was ist Ihr höchster Bildungsabschluss?</h6>
+                  </div>
+                  <div class="uappInfo__list">
+                    <div class="uappInfo__col">
+                      <div class="uappInfo__row">
+                        <p id="uniType2"></p>
+                        <p id="uniType"></p>
+                      </div>
+                    </div>
+                    <button type="button" class="stepBtn" data-tab="#step1">
+                      Ändern
+                    </button>
+                  </div>
+                </div>
+                <div class="uappInfo">
+                  <div class="uappInfo__title">
+                    <h6>
+                      Wie viel Erfahrung haben sie in folgenden Bereichen?
+                    </h6>
+                  </div>
+                  <div class="uappInfo__list">
+                    <div class="uappInfo__col">
+                      <div class="uappInfo__row">
+                        <p>LPH 2 und 3</p>
+                        <p id="lp-2"></p>
+                      </div>
+                      <div class="uappInfo__row">
+                        <p>LPH 6</p>
+                        <p id="lp-6"></p>
+                      </div>
+                      <div class="uappInfo__row">
+                        <p>LPH 7</p>
+                        <p id="lp-7"></p>
+                      </div>
+                      <div class="uappInfo__row">
+                        <p>LPH 8</p>
+                        <p id="lp-8"></p>
+                      </div>
+                    </div>
+                    <button type="button" class="stepBtn" data-tab="#step2">
+                      Ändern
+                    </button>
+                  </div>
+                </div>
+                <div class="uappInfo">
+                  <div class="uappInfo__title">
+                    <h6>Sprachen</h6>
+                  </div>
+                  <div class="uappInfo__list">
+                    <div class="uappInfo__col">
+                      <div class="uappInfo__row">
+                        <p>Deutsch</p>
+                        <p id="german"></p>
+                      </div>
+                      <div class="uappInfo__row">
+                        <p>Englisch</p>
+                        <p id="english"></p>
+                      </div>
+                    </div>
+                    <button type="button" class="stepBtn" data-tab="#step3">
+                      Ändern
+                    </button>
+                  </div>
+                </div>
+                <div class="uappInfo">
+                  <div class="uappInfo__title">
+                    <h6>Eintrittsdatum</h6>
+                  </div>
+                  <div class="uappInfo__list">
+                    <div class="uappInfo__col">
+                      <div class="uappInfo__row">
+                        <p id="birthDate"></p>
+                      </div>
+                    </div>
+                    <button type="button" class="stepBtn" data-tab="#step4">
+                      Ändern
+                    </button>
+                  </div>
+                </div>
+                <div class="uappInfo">
+                  <div class="uappInfo__title">
+                    <h6>PERSÖNLICHE DATEN</h6>
+                  </div>
+                  <div class="uappInfo__list">
+                    <div class="uappInfo__col">
+                      <div class="uappInfo__row">
+                        <p>Anrede</p>
+                        <p id="salutation"></p>
+                      </div>
+                      <div class="uappInfo__row">
+                        <p>Titel</p>
+                        <p id="title"></p>
+                      </div>
+                      <div class="uappInfo__row">
+                        <p>Vorname</p>
+                        <p id="name"></p>
+                      </div>
+                      <div class="uappInfo__row">
+                        <p>Nachname</p>
+                        <p id="surname"></p>
+                      </div>
+                      <div class="uappInfo__row">
+                        <p>Straße Nr.</p>
+                        <p id="street"></p>
+                      </div>
+                      <div class="uappInfo__row">
+                        <p>Wohnort</p>
+                        <p id="residence"></p>
+                      </div>
+                      <div class="uappInfo__row">
+                        <p>Telefon</p>
+                        <p id="phoneNum"></p>
+                      </div>
+                      <div class="uappInfo__row">
+                        <p>E-Mail</p>
+                        <p id="emailValue"></p>
+                      </div>
+                    </div>
+                    <button type="button" class="stepBtn" data-tab="#step6">
+                      Ändern
+                    </button>
+                  </div>
+                  <div class="uappInfo__text">
+                    <p>
+                      <b> Nachricht </b>
+                    </p>
+                    <p id="textField"></p>
+                  </div>
+                </div>
+                <div class="uappInfo">
+                  <div class="uappInfo__title">
+                    <h6>UPLOADS</h6>
+                  </div>
+                  <div class="uappInfo__list">
+                    <div class="uappInfo__col">
+                      <div class="uappInfo__row">
+                        <p>CV</p>
+                        <p id="cv"></p>
+                      </div>
+                      <div class="uappInfo__row">
+                        <p>Anschreiben</p>
+                        <p id="CoverLetter"></p>
+                      </div>
+                      <div class="uappInfo__row">
+                        <p>Zeugnisse</p>
+                        <p id="certificates"></p>
+                      </div>
+                      <div class="uappInfo__row">
+                        <p>Weiteres</p>
+                        <p id="moreFiles"></p>
+                      </div>
+                    </div>
+                    <button type="button" class="stepBtn" data-tab="#step5">
+                      Ändern
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="uappContent__foot">
+                <button
+                  type="button"
+                  class="uappContent__arrow stepBtn"
+                  data-tab="#step6"
+                >
+                  Zurück
+                </button>
+                <button type="submit" class="uappContent__arrow">
+                  absenden
+                </button>
+              </div>
+            </div>
+            <div class="uappContent">
+              <div class="uappContent__thanks">
+                <div class="uappContent__title myTitle">
+                  <h6>SENIORBAULEITER/PROJEKTLEITER (M/W/D) NRW</h6>
+                </div>
+                <div class="progress">
+                  <div class="progress__bar">
+                    <span style="max-width: 100%"></span>
+                  </div>
+                  <div class="progress__foot">
+                    <h6>VIELen dank!</h6>
+                  </div>
+                </div>
+                <div class="uappContent__title">
+                  <h6>Bewerbung wurde erfolgreich versendet</h6>
+                </div>
+                <p>
+                  Herzlichen Dank für Ihre Bewerbung. Sie erhalten an Ihre
+                  angegebene Email- Adresse eine Bestätigungsmail.
+                  <br />
+                  <br />
+                  Bitte geben Sie uns ein paar Tage Zeit diese zu sichten. Wir
+                  nehmen dann Kontakt mit Ihnen auf.
+                  <br />
+                  <br />
+                  Bis dahin wünschen wir Ihnen eine gute Zeit!
+                  <br />
+                  <br />
+                  Herzliche Grüße <br />
+                  Diete + Siepmann
+                </p>
+              </div>
+              <div class="uappContent__foot">
+                <button
+                  type="button"
+                  class="uappContent__arrow stepBtn"
+                  data-tab="#step1"
+                >
+                  Zurück zur Karriere Seite
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+      <!-- uapplication end
+    =========================================== -->
+      <!-- footer start
+    =========================================== -->
+      <footer id="site-footer">
+        <div class="container flex">
+          <div class="col">
+            <p>
+              <strong> Diete + Siepmann Ingenieurgesellschaft mbH<br /> </strong
+              ><br />
+              Rathausstraße 3<br />
+              41564 Kaarst<br />
+              Telefon <a href="tel:+492131979813">+49 2131 979813</a><br />
+              <a href="mailto:kaarst@diete-siepmann.de"
+                >kaarst@diete-siepmann.de</a
+              >
+            </p>
+          </div>
+
+          <div class="col">
+            <p>
+              <strong> Diete + Siepmann Ingenieurgesellschaft mbH<br /> </strong
+              ><br />
+              Marienstraße 10<br />
+              10117 Berlin-Mitte<br />
+              Telefon <a href="tel:+493027562000">+49 30 2756 2000</a><br />
+              <a href="mailto:berlin@diete-siepmann.de"
+                >berlin@diete-siepmann.de</a
+              >
+            </p>
+          </div>
+
+          <div class="col">
+            <p>
+              <strong>Diete + Siepmann Ingenieurgesellschaft mbH<br /> </strong
+              ><br />
+              Budapesterstraße 47<br />
+              20359 Hamburg<br />
+              Telefon <a href="tel:+49 40 8519 2349">+49 40 63270781</a><br />
+              <a href="mailto:hamburg@diete-siepmann.de"
+                >hamburg@diete-siepmann.de</a
+              >
+            </p>
+          </div>
+
+          <div class="col last">
+            <ul id="menu-footer" class="menu">
+              <li
+                id="menu-item-24"
+                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-privacy-policy menu-item-24"
+              >
+                <a
+                  rel="privacy-policy"
+                  href="https://www.diete-siepmann.de/datenschutzerklaerung/"
+                  >Datenschutz</a
+                >
+              </li>
+              <li
+                id="menu-item-23"
+                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-23"
+              >
+                <a href="https://www.diete-siepmann.de/impressum/">Impressum</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <a id="gotop" href="#" title="nach oben"></a>
+      </footer>
+      <!-- footer end
+    =========================================== -->
+    </main>
+    <!-- js
+    =========================================== -->
+    <script src="./js/main.js"></script>
+  </body>
+</html>

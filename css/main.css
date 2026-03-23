@@ -1,0 +1,733 @@
+@import "./fonts/stylesheet.css";
+.main {
+  overflow: hidden;
+}
+
+#application {
+  background-color: #fff;
+  min-height: unset;
+  font-family: "DIN Next Rounded LT Pro", sans-serif;
+  font-size: 16px;
+  color: #000;
+  line-height: 24px;
+  font-weight: 400;
+}
+#application *,
+#application *::before,
+#application *::after {
+  margin: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+#application .auto__container {
+  position: relative;
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+#application a {
+  text-decoration: none;
+  opacity: 1;
+  color: #fff;
+  -webkit-transition: 0.3s ease;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+#application a:hover {
+  opacity: 0.88;
+}
+#application ul li {
+  list-style: none;
+}
+#application h6 {
+  font-size: 20px;
+  line-height: 27px;
+  font-weight: 400;
+  margin: 0;
+}
+#application .uapp__inner {
+  min-height: 80vh;
+  padding: 150px 0;
+}
+#application .uappContent {
+  position: relative;
+  display: none;
+  max-width: 756px;
+  margin: 0 auto;
+}
+#application .uappContent.active {
+  display: block;
+  -webkit-animation: 0.2s linear fadeUp;
+          animation: 0.2s linear fadeUp;
+}
+#application .uappContent__inputs {
+  margin-bottom: 100px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+#application .uappContent__inputs.active .uappContent__inputs-inner {
+  display: block;
+}
+#application .uappContent__inputs.active .input.first {
+  margin-bottom: 20px;
+}
+#application .uappContent__inputs.active .input.first h6 {
+  display: none;
+}
+#application .uappContent__inputs-inner {
+  display: none;
+}
+#application .uappContent__inputs-inner.active {
+  display: block;
+}
+#application .uappContent__title {
+  margin-bottom: 30px;
+}
+#application .uappContent__title h6 {
+  font-weight: 700;
+}
+#application .uappContent__row {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin-bottom: 80px;
+}
+#application .uappContent__row:last-child {
+  margin: 0;
+}
+#application .uappContent__row .input__outer {
+  width: calc(50% - 12px);
+}
+#application .uappContent__row .input__outer.big {
+  width: 100%;
+  max-width: unset;
+}
+#application .uappContent__col {
+  width: calc(50% - 10px);
+  max-width: 366px;
+}
+#application .uappContent__foot {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding-top: 90px;
+}
+#application .uappContent__button {
+  width: 100%;
+  background-color: #c7c7c7;
+  color: #000;
+  font-family: "DIN Next Rounded LT Pro", sans-serif;
+  font-size: 19px;
+  line-height: 29px;
+  font-weight: 300;
+  cursor: pointer;
+  padding: 14px 20px;
+  text-transform: uppercase;
+  -webkit-transition: 0.3s ease;
+  transition: 0.3s ease;
+}
+#application .uappContent__button:disabled {
+  opacity: 0.33;
+  pointer-events: none;
+}
+#application .uappContent__button.active {
+  background-color: #000;
+  color: #fff;
+}
+#application .uappContent__training {
+  padding-top: 34px;
+  display: none;
+}
+#application .uappContent__training.active {
+  display: block;
+}
+#application .uappContent__university {
+  padding-top: 34px;
+  display: none;
+}
+#application .uappContent__university.active {
+  display: block;
+}
+#application .uappContent__university .input__outer {
+  width: 100%;
+}
+#application .uappContent__tag {
+  width: 100%;
+  height: 57px;
+  font-size: 19px;
+  line-height: 22px;
+  font-weight: 300;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  text-align: center;
+  background-color: #000;
+  color: #fff;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+#application .uappContent__radios {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  margin-bottom: 34px;
+}
+#application .uappContent__radios:last-child {
+  margin: 0;
+}
+#application .uappContent__radio {
+  width: 100%;
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  font-size: 19px;
+  line-height: 29px;
+  font-weight: 300;
+  cursor: pointer;
+  margin-bottom: 18px;
+}
+#application .uappContent__radio:last-child {
+  margin: 0;
+}
+#application .uappContent__radio input {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+#application .uappContent__radio input:checked ~ span {
+  background-color: #000;
+  color: #fff;
+}
+#application .uappContent__radio span {
+  width: 100%;
+  height: 100%;
+  background-color: #c7c7c7;
+  color: #000;
+  padding: 14px 20px;
+  text-transform: uppercase;
+  -webkit-transition: 0.3s ease;
+  transition: 0.3s ease;
+  text-align: center;
+}
+#application .uappContent__uploads .input.active input {
+  opacity: 1;
+}
+#application .uappContent__uploads .input.active label {
+  opacity: 0;
+}
+#application .uappContent__arrow {
+  font-size: 19px;
+  line-height: 29px;
+  font-weight: 300;
+  text-decoration: underline;
+  background-color: unset;
+  cursor: pointer;
+  font-family: "DIN Next Rounded LT Pro", sans-serif;
+  text-transform: uppercase;
+  color: #000;
+}
+#application .uappContent__arrow:disabled {
+  opacity: 0.22;
+  pointer-events: none;
+}
+#application .uappContent__req {
+  font-size: 19px;
+  line-height: 29px;
+  font-weight: 300;
+  margin-top: 30px;
+  text-transform: uppercase;
+}
+#application .uappInfo {
+  margin-bottom: 24px;
+}
+#application .uappInfo:last-child {
+  margin: 0;
+}
+#application .uappInfo__title {
+  border-bottom: 1px solid #000;
+  padding-bottom: 2px;
+  margin-bottom: 2px;
+}
+#application .uappInfo__title h6 {
+  font-weight: 700;
+  font-size: 19px;
+  line-height: 25px;
+}
+#application .uappInfo__list {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: flex-start;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin-bottom: 12px;
+}
+#application .uappInfo__list:last-child {
+  margin: 0;
+}
+#application .uappInfo__col {
+  width: calc(100% - 80px);
+  max-width: 662px;
+}
+#application .uappInfo__row {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+#application .uappInfo__row p {
+  width: calc(40% - 5px);
+  max-width: 236px;
+  font-weight: 400;
+}
+#application .uappInfo__row p:last-of-type {
+  width: calc(60% - 5px);
+  max-width: 366px;
+  font-weight: 300;
+}
+#application .uappInfo__text p {
+  font-weight: 300;
+}
+#application .uappInfo__text p b {
+  font-weight: 400;
+}
+#application .uappInfo p {
+  font-size: 19px;
+  line-height: 25px;
+}
+#application .uappInfo button {
+  width: 70px;
+  background-color: transparent;
+  font-family: "DIN Next Rounded LT Pro", sans-serif;
+  font-size: 15px;
+  line-height: 25px;
+  font-weight: 300;
+  opacity: 0.22;
+  cursor: pointer;
+  color: #000;
+  text-decoration: underline;
+  text-align: end;
+}
+#application .progress {
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: flex-start;
+  margin-bottom: 30px;
+}
+#application .progress__bar {
+  width: 100%;
+  margin-bottom: 7px;
+  height: 1px;
+  background-color: #000;
+  opacity: 0.22;
+  position: relative;
+}
+#application .progress__bar span {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 7px;
+  width: 100%;
+  -webkit-transition: 0.3s ease;
+  transition: 0.3s ease;
+  background-color: #000;
+}
+#application .progress__foot {
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  opacity: 0.22;
+  color: #000;
+}
+#application .progress__foot h6 {
+  font-weight: 400;
+  text-transform: uppercase;
+}
+#application .input {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  border-bottom: 1px solid #000;
+  margin-bottom: 20px;
+  position: relative;
+}
+#application .input.active input[type=date]::-webkit-inner-spin-button,
+#application .input.active input[type=date]::-webkit-calendar-picker-indicator {
+  opacity: 1;
+  width: unset;
+  height: unset;
+}
+#application .input.active input {
+  opacity: 1;
+}
+#application .input.active label {
+  opacity: 0;
+}
+#application .input.error {
+  border-color: #f11b1b;
+}
+#application .input.first {
+  margin-bottom: 40px;
+}
+#application .input.RemText {
+  margin-bottom: 20px;
+}
+#application .input.RemText h6 {
+  display: none;
+}
+#application .input:last-child {
+  margin: 0;
+}
+#application .input__outer {
+  display: block;
+  max-width: 366px;
+  margin-bottom: 30px;
+}
+#application .input__outer:last-child {
+  margin: 0;
+}
+#application .input__outer.hidden {
+  display: none;
+}
+#application .input__outer h6 {
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+#application .input input {
+  width: 100%;
+  height: 100%;
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 400;
+  min-height: 34px;
+  font-family: "DIN Next Rounded LT Pro", sans-serif;
+  padding-bottom: 2px;
+  -webkit-transition: 0.3s ease;
+  transition: 0.3s ease;
+}
+#application .input input.upper {
+  text-transform: uppercase;
+}
+#application .input select {
+  width: 100%;
+  height: 100%;
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 400;
+  font-family: "DIN Next Rounded LT Pro", sans-serif;
+  -webkit-appearance: none;
+  text-transform: uppercase;
+  padding-bottom: 7px;
+  cursor: pointer;
+}
+#application .input textarea {
+  width: 100%;
+  height: 100%;
+  font-size: 20px;
+  line-height: 34px;
+  font-weight: 400;
+  font-family: "DIN Next Rounded LT Pro", sans-serif;
+  padding-bottom: 2px;
+  resize: unset;
+}
+#application .input span {
+  width: 25px;
+  height: 25px;
+  border: 2px solid #000;
+  position: absolute;
+  top: 0;
+  right: 0;
+  pointer-events: none;
+}
+#application .input span::before {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 2px;
+  height: 65%;
+  content: "";
+  background-color: #000;
+  -webkit-transform: translate(-50%, -50%);
+          transform: translate(-50%, -50%);
+}
+#application .input span::after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 65%;
+  height: 2px;
+  content: "";
+  background-color: #000;
+  -webkit-transform: translate(-50%, -50%);
+          transform: translate(-50%, -50%);
+}
+#application .input label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  font-size: 19px;
+  line-height: 20px;
+  font-weight: 300;
+  font-family: "DIN Next Rounded LT Pro", sans-serif;
+  pointer-events: none;
+  opacity: 0.22;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-transition: 0.3s ease;
+  transition: 0.3s ease;
+}
+#application .input img {
+  position: absolute;
+  top: 0;
+  right: 0;
+  pointer-events: none;
+  width: 24px;
+}
+#application .input h6 {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  font-weight: 700;
+}
+#application input[type=date]::-webkit-inner-spin-button,
+#application input[type=date]::-webkit-calendar-picker-indicator {
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+}
+#application input[type=file] {
+  opacity: 0;
+}
+#application input[type=file]::-webkit-file-upload-button {
+  display: none;
+}
+
+@media (max-width: 1180px) {
+  #application .uapp__inner {
+    padding: 100px 0;
+  }
+}
+@media (max-width: 1024px) {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+}
+@media (max-width: 750px) {
+  #application .uapp__inner {
+    padding: 60px 0;
+  }
+  #application .uappContent__tag {
+    font-size: 14px;
+    line-height: 18px;
+  }
+  #application .uappContent__radio {
+    font-size: 14px;
+    line-height: 18px;
+  }
+  #application .uappContent__radio span {
+    padding: 12px 20px;
+  }
+  #application .uappContent__inputs {
+    margin-bottom: 50px;
+  }
+  #application .auto__container {
+    padding: 0 30px;
+  }
+}
+@media (max-width: 540px) {
+  #application h6 {
+    font-size: 15px;
+    line-height: 20px;
+  }
+  #application .uapp__inner {
+    padding: 45px 0;
+    min-height: unset;
+  }
+  #application .uappContent__title {
+    margin-bottom: 20px;
+  }
+  #application .uappContent__tag {
+    font-size: 16px;
+    line-height: 18px;
+    margin-bottom: 16px;
+    height: 44px;
+  }
+  #application .uappContent__radio {
+    font-size: 16px;
+    line-height: 18px;
+    margin-bottom: 12px;
+  }
+  #application .uappContent__radio span {
+    padding: 12px 20px;
+  }
+  #application .uappContent__button {
+    font-size: 15px;
+    line-height: 20px;
+    padding: 12px 20px;
+  }
+  #application .uappContent__row {
+    margin-bottom: 30px;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+  }
+  #application .uappContent__row .input__outer {
+    width: 100%;
+    max-width: unset;
+  }
+  #application .uappContent__col {
+    width: 100%;
+    max-width: unset;
+    margin-bottom: 16px;
+  }
+  #application .uappContent__col:last-child {
+    margin: 0;
+  }
+  #application .uappContent__training {
+    padding-top: 22px;
+  }
+  #application .uappContent__university {
+    padding-top: 22px;
+  }
+  #application .uappContent__arrow {
+    font-size: 14px;
+    line-height: 18px;
+  }
+  #application .uappContent__foot {
+    padding-top: 40px;
+  }
+  #application .uappContent__req {
+    font-size: 14px;
+    line-height: 18px;
+  }
+  #application .uappInfo {
+    margin-bottom: 16px;
+  }
+  #application .uappInfo__title {
+    margin-bottom: 7px;
+  }
+  #application .uappInfo__title h6 {
+    font-size: 16px;
+    line-height: 20px;
+  }
+  #application .uappInfo__col {
+    width: calc(100% - 50px);
+  }
+  #application .uappInfo__row {
+    margin-bottom: 3px;
+  }
+  #application .uappInfo__row:last-child {
+    margin: 0;
+  }
+  #application .uappInfo__row p {
+    width: calc(34% - 3px);
+  }
+  #application .uappInfo__row p:last-of-type {
+    width: calc(66% - 3px);
+  }
+  #application .uappInfo p {
+    font-size: 13px;
+    line-height: 18px;
+  }
+  #application .uappInfo button {
+    width: 45px;
+    font-size: 12px;
+    line-height: 18px;
+  }
+  #application .input__outer h6 {
+    margin-bottom: 10px;
+  }
+  #application .input input {
+    min-height: 24px;
+  }
+  #application .input input,
+#application .input select,
+#application .input textarea {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  #application .input span {
+    width: 18px;
+    height: 18px;
+  }
+  #application .input label {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  #application .input img {
+    width: 18px;
+  }
+  #application .progress {
+    margin-bottom: 20px;
+  }
+  #application .progress h6 {
+    font-size: 14px;
+  }
+}
